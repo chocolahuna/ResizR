@@ -1,0 +1,5 @@
+{
+  "name": "画像圧縮機",
+  "description": "Bulk image resizing and JPEG compression tool. Set your preferences, drop images, and download optimized versions instantly.",
+  "requestFramePermissions": []
+}
